@@ -1,65 +1,58 @@
-# 🛍️ Full Stack E-Commerce Web Application
+# E-Commerce Full-Stack Application
 
-A modern full-stack E-Commerce web application built using React.  
-This project includes a **User Storefront (Frontend)** and an **Admin Dashboard** for managing products and orders.
+Full-stack e-commerce platform featuring a customer storefront, an admin management dashboard, and a Node.js + Express REST API with MongoDB, Cloudinary media storage, and Stripe/Razorpay payment support.
 
----
-
-## 🌐 Live Demo
-
-- 🛒 **User Website (Frontend)**  
-  https://ecommerce-frontend-dusky-ten.vercel.app/
-
-- ⚙️ **Admin Dashboard**  
-  https://ecommerce-admin-nu-woad.vercel.app/
+**Backend Deployment:** [ecommerce-backend-ten-ashen.vercel.app](https://ecommerce-backend-ten-ashen.vercel.app)
 
 ---
 
-## 📌 Features
+## Technology Stack
 
-### 🛒 User Side (Frontend)
-- Browse products
-- View product details
-- Add to cart
-- Update cart quantity
-- Remove from cart
-- Search products
-- User login & registration
-- Responsive design
-
-### ⚙️ Admin Dashboard
-- Add new products
-- Edit products
-- Delete products
-- View product list
-- Manage orders
-- Inventory management
+- **Frontend & Admin:** React.js, Vite, CSS / Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database & Media:** MongoDB, Cloudinary
+- **Payments & Auth:** Stripe, Razorpay, JWT
 
 ---
 
-## 🛠️ Tech Stack
+## Installation & Running Locally
 
-### Frontend
-- React.js
-- React Router DOM
-- Context API
-- Tailwind CSS / CSS
-- Axios
+### 1. Backend (`backend/`)
+```bash
+cd backend
+npm install
+cp .env.example .env
+npm start
+```
 
-### Admin Panel
-- React.js
-- Protected Routes
-- CRUD Operations
+### 2. Frontend (`frontend/`)
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-### Backend (If Included)
-- Node.js
-- Express.js
-- MongoDB
-- JWT Authentication
-
-### Deployment
-- Vercel
+### 3. Admin Panel (`admin/`)
+```bash
+cd admin
+npm install
+npm run dev
+```
 
 ---
 
-## 📁 Project Structure
+## Folder Structure
+
+```text
+ecommerce-app/
+├── admin/          # Admin inventory & order management UI
+├── backend/        # Express API, MongoDB models, payment & auth routes
+└── frontend/       # Customer storefront UI
+```
+
+---
+
+## Author
+
+**Rahul Kumar** — B.Tech CSE, IIIT Ranchi  
+GitHub: [@RahulKumarsb-45](https://github.com/RahulKumarsb-45)
